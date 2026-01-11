@@ -1,0 +1,18 @@
+[
+  {
+    "input": "Hello, how are you?",
+    "output": "I am happy and ready to communicate."
+  },
+  {
+    "input": "Why are you angry?",
+    "output": "I am angry because the situation is frustrating."
+  },
+  {
+    "input": "What are you doing?",
+    "output": "I am interacting inside the metaverse."
+  },
+  {
+    "input": "Nice to meet you",
+    "output": "I am happy to meet you too."
+  }
+]

@@ -1,0 +1,6 @@
+torch
+transformers
+sentencepiece
+psutil
+accelerate
+huggingface_hub

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# HuggingFace / Transformers cache
+.cache/
+models--*
+hf_cache/
+
+# Trained model weights (DO NOT PUSH)
+my_model/
+
+# OS files
+.DS_Store
+Thumbs.db
